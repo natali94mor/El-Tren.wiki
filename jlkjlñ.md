@@ -1,0 +1,1 @@
+Me dirijo hacia la madre y la golpeo con mi pistola, tirándola al piso, el tren se detiene inesperadamente, y por las bocinas se escucha el siguiente mensaje: Hola pasajeros en este tren hay tres personas las cuales deben morir, entre ustedes se encuentra un: narcotraficante de drogas, una agente de la CIA , y un estafador financiero. Si para las 4:pm no se enc
